@@ -47,7 +47,7 @@ cd slope2
 
 ### 3. Launch the Application
 ```bash
-Open index.html in any modern web browser
+Open index.html in any modern browser
 ```
 
 
